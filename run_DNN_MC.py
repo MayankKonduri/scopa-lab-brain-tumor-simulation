@@ -55,7 +55,7 @@ class MCDNNLoss(Loss): # creating a custom loss function
         return param_loss + self.lambda_weight * data_loss
 
 
-path = '/Users/amang/Research/code/pdeml'
+path = '.'
 chkfn = "chkpts.keras"
 
 from SetupNN import *

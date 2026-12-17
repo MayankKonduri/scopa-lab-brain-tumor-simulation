@@ -7,7 +7,7 @@ import sys
 def mse_loss(theta_true, theta_pred):
     return tf.reduce_mean(tf.square(theta_true - theta_pred))
 
-path = '/Users/mayank/Documents/Github/pdeml'
+path = '.'
 chkfn = "chkpts.keras"
 
 from SetupNN import *
